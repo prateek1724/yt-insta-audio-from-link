@@ -1,0 +1,2 @@
+# Pin major line; bump after `pip install -U yt-dlp` if you need newer extractors.
+yt-dlp>=2025.11.12
